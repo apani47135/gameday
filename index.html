@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Gameday">
+<meta name="theme-color" content="#0a0e1a">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+<title>Gameday</title>
+</head><body>
+<div id="setup" hidden>
+  <form id="form">
+    <h1>Gameday</h1>
+    <p>Your Sleeper league, live.</p>
+    <input id="username" placeholder="Sleeper username" autocapitalize="off" autocorrect="off" spellcheck="false">
+    <button>Find my leagues</button>
+    <button type="button" class="ghost" id="demoBtn">Try the demo</button>
+    <div id="leagueList"></div>
+    <div id="setupErr" class="err"></div>
+  </form>
+</div>
+<div id="app" hidden>
+  <header>
+    <div><strong id="leagueName"></strong><span id="weekLabel"></span></div>
+    <div id="status"></div>
+    <nav>
+      <button id="pickBtn">Matchups</button>
+      <button id="chatBtn">League chat ↗</button>
+      <button id="refreshBtn">Refresh</button>
+      <button id="switchBtn">Switch league</button>
+    </nav>
+  </header>
+  <div id="ticker"></div>
+  <main>
+    <section id="hero"></section>
+    <section><h2>Other matchups</h2><div id="matchups"></div></section>
+    <aside>
+      <h2>Games that matter</h2><div id="games"></div>
+      <h2>Big plays</h2><div id="feed"><p class="muted">Plays show up here as points change.</p></div>
+    </aside>
+  </main>
+</div>
+<dialog id="detail"></dialog>
+<dialog id="picker"></dialog>
+<div id="splash"></div>
+<canvas id="confetti"></canvas>
+<script src="demo.js"></script>
+<script src="app.js"></script>
+</body></html>
